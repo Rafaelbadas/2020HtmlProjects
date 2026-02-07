@@ -1,0 +1,49 @@
+.fundo {
+    background-color: #FEC106;
+}
+
+.image {
+    width: 142px;
+}
+
+.right a {
+    color: black;
+    text-decoration: none;
+    padding: 15px;
+}
+
+.right a:hover {
+    text-decoration: none;
+    color: black;
+}
+
+.right {
+    text-align: right;
+}
+
+.empurra {
+    margin-top: 13px;
+}
+
+.whit {
+    color: white;
+}
+
+.dire{
+    padding: 25px;
+}
+
+.cima{
+    padding-top: 12px;
+}
+
+.faixa{
+    size: 2px;
+}
+
+.no a:hover{
+    text-decoration: none;
+}
+.direita{
+    text-align:center;
+}

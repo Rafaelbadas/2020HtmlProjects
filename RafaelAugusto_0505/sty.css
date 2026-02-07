@@ -1,0 +1,141 @@
+header h1{
+    font-size:40px;
+    color: black;
+    padding-top: 5px;
+    margin-bottom: 15px;
+}
+
+header a:hover {
+    text-decoration: none;
+}
+
+.white {
+    background-color: white;
+}
+
+.banner {
+    width: 0px;
+    height:250px;
+    margin-top:200px;
+    margin-left: 100px;
+    border: 1px black solid;
+}
+
+
+.card{
+    width: 800px;
+}
+
+.cat1{
+    margin-left: 15px;
+    font-size: 15px;
+}
+
+.col-md-3 h1{
+    font-size:25px;
+    font-weight:bold;
+    margin-left: 0px;
+
+}
+
+body h2{
+    font-size: 30px;
+}
+
+.col-md-3 a{
+    color:black;
+}
+
+.col-md-3 a:hover{
+    text-decoration: none;
+    color:black;
+    background-color: lightgray;
+    font-size: 18px;
+    transition: 0.5s;
+}
+
+
+
+.conto{
+    border: 2px black solid;
+}
+
+.capa{
+    width: 110px;
+    height: 160px;
+    border: 1px lightgray solid;
+    margin-right: 10px;
+}
+
+.jogo{
+    float:left;
+}
+
+.clear{
+    clear: both;
+}
+
+.col-md-9 h1{
+    color:darkgreen;
+    font-size:15px;
+}
+i{
+    color:goldenrod;
+}
+
+
+.dire{
+    padding: 25px;
+}
+
+.cima{
+    padding-top: 12px;
+}
+
+.no a:hover{
+    text-decoration: none;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ @media (max-width: 575.98px) { 
+
+ }
+
+@media (min-width: 576px) and (max-width: 767.98px) { 
+
+ }
+
+@media (min-width: 768px) and (max-width: 991.98px) { 
+
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+
+}
+
+@media (min-width: 1200px) { 
+
+}

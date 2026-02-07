@@ -1,0 +1,31 @@
+<h2>Barra de navegação com menu responsivo</h2>
+ 
+ <nav class="navbar navbar-expand-xg navbar-dark bg-dark">
+
+     <!-- logo-->
+     <a href="" class="navbar-brand"> Chalé Hotel</a> 
+ 
+       <!-- menu Hamburguer-->
+       <button class="navbar-toggler" data-toggle="collapse" data-target="#nav-target"> 
+         <span class="navbar-toggler-icon"></span>
+       </button>
+
+     <div class="collapse navbar-collapse" id="nav-target">
+        <!--faz com que os itens fiquem dentro do botão-->
+     <ul class="navbar-nav ml-auto">  <!--ml: posiciona os itens a esquerda  -->
+       <li class=" nav-item">
+          <a href="#" class="nav-link">Home</a> <!-- item ativo -->
+       </li>
+       <li class="nav-item">
+         <a href="#" class="nav-link">Serviços</a>
+       </li>
+       <li class="nav-item">
+         <a href="#" class="nav-link">Sobre</a>
+       </li>
+       <li class="nav-item">
+         <a href="#" class="nav-link">Sobre</a>
+       </li>
+     </ul>
+     </div>
+ </nav>
+ 

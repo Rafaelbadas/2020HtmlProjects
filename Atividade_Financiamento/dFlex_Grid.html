@@ -1,0 +1,72 @@
+-
+<!doctype html>
+<html lang="pt-br">
+
+<head>
+
+    <title>Bootstrap - Sistema de grids</title>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+
+    <style>
+        .borda {
+            border: 1px solid #f94646;
+        }
+    </style>
+</head>
+
+<body>
+
+
+
+
+    <div class="container">
+        <div class="row">
+            <!--FlexBox: torna elementos flexiveis em relação ao alinhamento
+            d-flex: torna a coluna um flex-box-->
+            <div class="col-md-6 d-flex borda">
+                <div class="align-self-center">
+                    <h1 class="display-4">EXEMPLO D-FLEXBOX</h1>
+                    <p> Area 1 <br> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas ullamcorper ullamcorper lorem eu tempor. Mauris ut ultricies diam, eu vestibulum lectus.</p>
+                </div>
+            </div>
+            <div class="col-md-6  d-none d-md-block borda">
+                <!-- d-none: não apareça o conteúdo
+            d-md-block: Mostra o conteudo a partir de um ponto da tela-->
+
+                <img src="imagens/gato.jpg" class="img-fluid">
+
+            </div>
+
+        </div>
+
+    </div>
+    <br>
+    <br>
+    <br>
+
+    <div class="container">
+        <div class="row">
+            <div class="col-md-6  borda">
+                <div class="align-self-center">
+                    <h1 class="display-4">EXEMPLO SEM D-FLEXBOX</h1>
+                    <p> Area 1 <br> Lorem ipsum dolor sit amet, consectetur adipiscing elit. Maecenas ullamcorper ullamcorper lorem eu tempor. Mauris ut ultricies diam, eu vestibulum lectus.</p>
+                </div>
+            </div>
+            <div class="col-md-6  d-none d-md-block borda">
+
+
+                <img src="imagens/gato.jpg" class="img-fluid">
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+
+</body>
+
+</html>

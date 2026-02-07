@@ -1,0 +1,120 @@
+body{
+    background: url(imagens/capa.png),
+                url(imagens/ruido.png),
+                linear-gradient(50deg,#ff4169, #7c26f8);
+        
+        background-attachment: fixed;
+        }
+
+
+
+html, body, #home {
+    height: 100%;
+}
+html, body, #home {
+    overflow-x: hidden;
+}
+
+
+.top h1{
+    font-weight: 900;
+    margin-bottom: 50px;
+    color:white;
+    font-size:100px;
+}
+
+.top .bota{
+    border-radius: 500px;
+    padding: 10px 20px;
+}
+
+.top{
+    padding-top: 00px;
+}
+
+.top a:hover{
+    color:blue;
+}
+
+#servicos{
+    background-color:white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.albuns {
+    padding: 20px 0px;
+}
+
+h2{
+    font-size: 50px;
+    font-weight:700;
+}
+h3{
+    font-size: 30px;
+    font-weight:700;
+}
+
+#servicos h2, h3, p{
+    color:#7c26f8;
+}
+#recursos{
+    background-color:white;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ @media (max-width: 575.98px) { 
+    .top h1{
+        font-size: 60px;
+    }
+    .top .bota{
+        font-size: 19px;
+        margin: 10px 15px;
+    }
+ }
+
+@media (min-width: 576px) and (max-width: 767.98px) { 
+    .top h1{
+        font-size: 70px;
+    }
+    .top .bota{
+        font-size: 19px;
+        margin: 10px 15px;
+    }
+ }
+
+@media (min-width: 768px) and (max-width: 991.98px) { 
+    .top h1{
+        font-size: 80px;
+    }
+}
+
+@media (min-width: 992px) and (max-width: 1199.98px) { 
+    .top h1{
+        font-size: 90px;
+    }
+}
+
+@media (min-width: 1200px) { 
+    .top h1{
+        font-size: 100px;
+    }
+}
